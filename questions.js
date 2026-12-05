@@ -10,7 +10,7 @@ const SEASONS = [
    {
     "id": "s1-tune",
     "name": "NAME THAT TUNE",
-    "subname": "Play each song for 5 seconds",
+    "subname": "Five seconds. Name it.",
     "format": "",
     "bonus": false,
     "color": "#ff3d8b",
@@ -140,7 +140,7 @@ const SEASONS = [
    {
     "id": "s1-warmup",
     "name": "WARM UP",
-    "subname": "Name the bebes",
+    "subname": "Name the babies",
     "format": "Name the baby.",
     "bonus": false,
     "color": "#ff6eb4",
@@ -165,7 +165,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Pup",
-      "sub": "",
+      "sub": "Hooded seal pups are weaned at just four days old, the shortest nursing of any mammal",
       "img": "",
       "amedia": null,
       "note": [],
@@ -179,7 +179,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Cub",
-      "sub": "",
+      "sub": "Cubs wear a fluffy grey mantle that may help them pass as honey badgers",
       "img": "",
       "amedia": null,
       "note": [],
@@ -193,7 +193,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Infant",
-      "sub": "Same word we use for human babies",
+      "sub": "Same word we use for human babies, so baby counts too",
       "img": "",
       "amedia": null,
       "note": [],
@@ -311,7 +311,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Yanny and Laurel",
-      "sub": "",
+      "sub": "The voice belongs to Jay Aubrey Jones, a Broadway actor who recorded words for Vocabulary.com",
       "img": "",
       "amedia": null,
       "note": [],
@@ -325,7 +325,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Planking",
-      "sub": "",
+      "sub": "In the UK it began years earlier as the Lying Down Game",
       "img": "",
       "amedia": null,
       "note": [],
@@ -348,12 +348,12 @@ const SEASONS = [
       "statLabel": ""
      },
      {
-      "q": "Whose bum stole the show at the 2011 royal wedding?",
+      "q": "Whose butt stole the show at the 2011 royal wedding?",
       "media": null,
       "options": [],
       "correct": -1,
       "answer": "Pippa Middleton",
-      "sub": "",
+      "sub": "Her dress was by Sarah Burton at Alexander McQueen, who also made Kate's",
       "img": "",
       "amedia": null,
       "note": [],
@@ -376,7 +376,35 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Capybara",
-      "sub": "",
+      "sub": "Venezuelans can eat it during Lent, since the Church once counted it as fish",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "This deep-sea fish dangles a glowing lure from its head to catch prey in total darkness. Name it.",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Anglerfish",
+      "sub": "The glow comes from bacteria living inside the lure",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "The only mammal covered head to tail in scales is also the most trafficked mammal in the world. Name it.",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Pangolin",
+      "sub": "Its name comes from a Malay word meaning 'one who rolls up'",
       "img": "",
       "amedia": null,
       "note": [],
@@ -404,35 +432,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Red panda",
-      "sub": "",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "This deep-sea fish dangles a glowing lure from its head to catch prey in total darkness. Name it.",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Anglerfish",
-      "sub": "",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "The only mammal covered head to tail in scales is also the most trafficked mammal in the world. Name it.",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Pangolin",
-      "sub": "",
+      "sub": "Its nickname is the firefox, and Mozilla's browser shares it",
       "img": "",
       "amedia": null,
       "note": [],
@@ -470,7 +470,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Kanye West",
-      "sub": "",
+      "sub": "Beyoncé later gave up her own moment so Taylor could finish her speech",
       "img": "",
       "amedia": null,
       "note": [],
@@ -512,7 +512,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Roblox",
-      "sub": "",
+      "sub": "Its working name was DynaBlocks",
       "img": "",
       "amedia": null,
       "note": [],
@@ -536,7 +536,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "His gun",
-      "sub": "",
+      "sub": "Mark Foster wrote it while working as a jingle writer for commercials",
       "img": "",
       "amedia": null,
       "note": [],
@@ -583,54 +583,12 @@ const SEASONS = [
     "bonus": false,
     "questions": [
      {
-      "q": "Where did history's first gender reassignment surgery take place?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Germany (Berlin)",
-      "sub": "Dora Richter, at Magnus Hirschfeld's Institute for Sexual Science in Berlin, in 1931",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "Which came first: the lighter or the match you strike?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "The lighter",
-      "sub": "Döbereiner's lamp, 1823. John Walker's friction match came in 1826.",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "What is the nearest star to Earth, apart from the Sun?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Proxima Centauri",
-      "sub": "Also called Alpha Centauri C, about 4.24 light years away",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
       "q": "What is the only mammal capable of true flight?",
       "media": null,
       "options": [],
       "correct": -1,
       "answer": "Bats",
-      "sub": "",
+      "sub": "About one in five mammal species on Earth is a bat",
       "img": "",
       "amedia": null,
       "note": [],
@@ -653,12 +611,54 @@ const SEASONS = [
       "statLabel": ""
      },
      {
+      "q": "What is the nearest star to Earth, apart from the Sun?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Proxima Centauri",
+      "sub": "Also called Alpha Centauri C, about 4.24 light years away",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Which came first: the lighter or the match you strike?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "The lighter",
+      "sub": "Döbereiner's lamp, 1823. John Walker's friction match came in 1826.",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
       "q": "Which two letters of the alphabet don't appear anywhere on the periodic table?",
       "media": null,
       "options": [],
       "correct": -1,
       "answer": "J and Q",
       "sub": "J used to be there: older German tables wrote iodine as J, for Jod.",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Where did history's first gender reassignment surgery take place?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Germany (Berlin)",
+      "sub": "Dora Richter, at Magnus Hirschfeld's Institute for Sexual Science in Berlin, in 1931",
       "img": "",
       "amedia": null,
       "note": [],
@@ -682,7 +682,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Ethiopia",
-      "sub": "",
+      "sub": "Its calendar has 13 months and runs about seven years behind ours",
       "img": "",
       "amedia": null,
       "note": [],
@@ -777,7 +777,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Stephen Colbert",
-      "sub": "",
+      "sub": "Paul McCartney, who played that stage with The Beatles in 1964, turned off the lights",
       "img": "",
       "amedia": null,
       "note": [],
@@ -906,7 +906,7 @@ const SEASONS = [
    {
     "id": "s2-warmup",
     "name": "NAME THAT TUNE",
-    "subname": "Play each song for 5 seconds",
+    "subname": "Five seconds. Name it.",
     "format": "Five songs, five comebacks. Play the clip and name it.",
     "bonus": false,
     "color": "#ff6eb4",
@@ -1081,7 +1081,7 @@ const SEASONS = [
       "options": [
        "Anne Hathaway",
        "Angelina Jolie",
-       "Adele",
+       "Amanda Seyfried",
        "Amy Adams"
       ],
       "correct": 1,
@@ -1091,27 +1091,6 @@ const SEASONS = [
       "amedia": null,
       "note": [
        "It got its own Twitter account before she left the building."
-      ],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "Anthropic, one of the world's leading AI safety companies, was co-founded by a brother and sister who both left OpenAI over concerns about the direction of the technology. What is their shared last name?",
-      "media": null,
-      "options": [
-       "Altman",
-       "Acton",
-       "Andreessen",
-       "Amodei"
-      ],
-      "correct": 3,
-      "answer": "Amodei",
-      "sub": "Dario and Daniela Amodei founded Anthropic in 2021",
-      "img": "assets/img-r1-q3-amodei.jpg",
-      "amedia": null,
-      "note": [
-       "They left OpenAI along with several colleagues over disagreements about how fast to push development versus how carefully to test for safety."
       ],
       "source": "",
       "stat": "",
@@ -1136,6 +1115,27 @@ const SEASONS = [
       "amedia": null,
       "note": [
        "Xolotl was the god of fire, lightning, and the underworld, who allegedly transformed into the salamander to avoid being sacrificed by the other gods. The axolotl that carries his myth is now almost exclusively found in captivity. Depending on your perspective, that's either ironic or deeply on brand."
+      ],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Anthropic, one of the world's leading AI safety companies, was co-founded by a brother and sister who both left OpenAI over concerns about the direction of the technology. What is their shared last name?",
+      "media": null,
+      "options": [
+       "Altman",
+       "Acton",
+       "Andreessen",
+       "Amodei"
+      ],
+      "correct": 3,
+      "answer": "Amodei",
+      "sub": "Dario and Daniela Amodei founded Anthropic in 2021",
+      "img": "assets/img-r1-q3-amodei.jpg",
+      "amedia": null,
+      "note": [
+       "They left OpenAI along with several colleagues over disagreements about how fast to push development versus how carefully to test for safety."
       ],
       "source": "",
       "stat": "",
@@ -1173,38 +1173,6 @@ const SEASONS = [
     "color": "#22c55e",
     "questions": [
      {
-      "q": "Why did the very first families of Ahuzat Bayit leave the strip that is now Rothschild Boulevard empty in 1909?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "It was a dry gully nobody wanted to build on, so they dumped the sand from levelling their plots into it",
-      "sub": "Trees went in a year later and it became the boulevard",
-      "img": "assets/img-r2-q1-rothschild-1909.jpg",
-      "amedia": null,
-      "note": [
-       "The famous 1909 plot lottery took place right along that gully."
-      ],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "Tel Aviv has around 30,000 dogs in a tiny urban footprint.\n\nWhich neighbourhood has the most dogs per resident?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Florentin",
-      "sub": "The city estimates one in three people there has a dog",
-      "img": "assets/doganswer.jpg",
-      "amedia": null,
-      "note": [
-       "The combination of industrial conversions, young tenants without gardens, and a general attitude that the street is the garden means the pavements function as a continuous dog social event at all hours. If you've walked through on a Saturday morning you don't need further explanation."
-      ],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
       "q": "In summer 2011, a tent city took over Rothschild Boulevard. A month earlier, a Facebook boycott of one everyday supermarket item kicked off that wave of protest.\n\nWhat was it?",
       "media": {
        "kind": "img",
@@ -1240,6 +1208,22 @@ const SEASONS = [
       "statLabel": ""
      },
      {
+      "q": "Tel Aviv has around 30,000 dogs in a tiny urban footprint.\n\nWhich neighbourhood has the most dogs per resident?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Florentin",
+      "sub": "The city estimates one in three people there has a dog",
+      "img": "assets/doganswer.jpg",
+      "amedia": null,
+      "note": [
+       "The combination of industrial conversions, young tenants without gardens, and a general attitude that the street is the garden means the pavements function as a continuous dog social event at all hours. If you've walked through on a Saturday morning you don't need further explanation."
+      ],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
       "q": "Which restaurant group is behind Brasserie, Coffee Bar and Hotel Montefiore?",
       "media": null,
       "options": [
@@ -1255,6 +1239,22 @@ const SEASONS = [
       "amedia": null,
       "note": [
        "Nox handles the nightlife venues. R2M is the empire of the Tuesday night dinner you're trying to impress someone with. Most people who eat there regularly have never thought about who runs it."
+      ],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Why did the very first families of Ahuzat Bayit leave the strip that is now Rothschild Boulevard empty in 1909?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "It was a dry gully nobody wanted to build on, so they dumped the sand from levelling their plots into it",
+      "sub": "Trees went in a year later and it became the boulevard",
+      "img": "assets/img-r2-q1-rothschild-1909.jpg",
+      "amedia": null,
+      "note": [
+       "The famous 1909 plot lottery took place right along that gully."
       ],
       "source": "",
       "stat": "",
@@ -1382,7 +1382,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Wardrobe malfunction",
-      "sub": "The FCC received over 540,000 complaints",
+      "sub": "The FCC received over 540,000 complaints · Nipplegate counts too",
       "img": "assets/img-r4-q1-janet.jpg",
       "amedia": null,
       "note": [
@@ -1723,7 +1723,7 @@ const SEASONS = [
       "options": [],
       "correct": -1,
       "answer": "Leading a fake army",
-      "sub": "June 6, 1944. Patton was in disgrace after slapping a soldier in Sicily, so the Allies used his fame as bait",
+      "sub": "June 6, 1944. Patton was in disgrace after slapping a soldier in Sicily, so the Allies used his fame as bait · anything about the decoy army counts",
       "img": "assets/img-r7-history-tanks.jpg",
       "amedia": null,
       "note": [
@@ -1811,12 +1811,12 @@ const SEASONS = [
     "color": "#ec4899",
     "questions": [
      {
-      "q": "In 1998, the Eurovision Song Contest became a massive milestone for trans visibility when a pop singer won the entire competition with the hit track Diva.\n\nName the artist.",
+      "q": "The Eurovision Song Contest became a massive milestone for trans visibility when a pop singer won the whole thing with the hit track Diva.\n\nName the artist.",
       "media": null,
       "options": [],
       "correct": -1,
       "answer": "Dana International",
-      "sub": "Representing Israel at Eurovision 1998 in Birmingham",
+      "sub": "Representing Israel at Eurovision in Birmingham",
       "img": "assets/img-r9-q1-dana.webp",
       "amedia": {
        "kind": "yt",
@@ -2194,7 +2194,7 @@ const SEASONS = [
    {
     "id": "s3-warmup",
     "name": "NAME THAT TUNE",
-    "subname": "Play each song for 5 seconds",
+    "subname": "Five seconds. Name the show.",
     "format": "Play the clip. Name the show.",
     "bonus": false,
     "color": "#ff6eb4",
@@ -2232,7 +2232,7 @@ const SEASONS = [
       },
       "options": [],
       "correct": -1,
-      "answer": "CSI Miami",
+      "answer": "CSI: Miami",
       "sub": "\"Won't Get Fooled Again,\" performed by The Who · CBS · 2002-2012",
       "img": "",
       "amedia": null,
@@ -2326,32 +2326,6 @@ const SEASONS = [
     "color": "#f59e0b",
     "questions": [
      {
-      "q": "This famous Seattle raccoon with a spinal deformity became one of the internet's biggest viral celebrities.\n\nWhat's his name?",
-      "media": {
-       "kind": "img",
-       "src": "assets/jimothy-q.png"
-      },
-      "options": [],
-      "correct": -1,
-      "answer": "Jimothy",
-      "sub": "A wild raccoon living in Seattle's Ballard neighborhood · over 8 million views on the original clip by late July 2026 · his own Wikipedia page and Dungeons and Dragons stat block",
-      "img": "",
-      "amedia": {
-       "kind": "yt",
-       "id": "wHdVnikj39U",
-       "start": 0,
-       "video": true
-      },
-      "note": [
-       "The original video was filmed by Ballard resident Kiana Hall, who spotted him on an evening walk in July 2026",
-       "He's since been named Washingtonian of the Day by the state governor, been put forward for a Seattle city proclamation, and been featured by the Mariners at their games",
-       "Wildlife officials have asked people not to approach him. People are approaching him anyway."
-      ],
-      "source": "Smithsonian Magazine, July 2026; KOMO News, July 2026",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
       "q": "Elliot Page made headlines with his casting in The Odyssey. What 2007 indie hit made him a star?",
       "media": null,
       "options": [],
@@ -2365,6 +2339,27 @@ const SEASONS = [
        "Page received an Academy Award nomination for Best Actress for the role"
       ],
       "source": "Academy Awards database; Box Office Mojo; AV Club, 2022",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "This British toymaker was named one of TIME's 100 most influential companies of 2026. Their revenue passed $440 million in 2024.\n\nWhat's the brand?",
+      "media": {
+       "kind": "img",
+       "src": "assets/jellycat-q.webp"
+      },
+      "options": [],
+      "correct": -1,
+      "answer": "Jellycat",
+      "sub": "Founded in London in 1999 by brothers Thomas and William Gatacre · sales hit £450 million in 2025",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "They deliberately \"retire\" character designs on a rotation, creating scarcity and a resale market where discontinued pieces sell for huge sums",
+       "Their Amuseables line broke the assumption that a plush toy has to be an animal, turning coffee cups, toast, and avocados into collectible lifestyle objects",
+       "Their pop-ups include a Fish & Chips counter in Selfridges in London"
+      ],
+      "source": "TIME 100 Most Influential Companies 2026; Inside Retail, October 2025; ITV News, October 2026",
       "stat": "",
       "statLabel": ""
      },
@@ -2404,23 +2399,28 @@ const SEASONS = [
       "statLabel": ""
      },
      {
-      "q": "This British toymaker was named one of TIME's 100 most influential companies of 2026. Their revenue passed $440 million in 2024.\n\nWhat's the brand?",
+      "q": "This famous Seattle raccoon with a spinal deformity became one of the internet's biggest viral celebrities.\n\nWhat's his name?",
       "media": {
        "kind": "img",
-       "src": "assets/jellycat-q.webp"
+       "src": "assets/jimothy-q.png"
       },
       "options": [],
       "correct": -1,
-      "answer": "Jellycat",
-      "sub": "Founded in London in 1999 by brothers Thomas and William Gatacre · sales hit £450 million in 2025",
+      "answer": "Jimothy",
+      "sub": "A wild raccoon living in Seattle's Ballard neighborhood · over 8 million views on the original clip by late July 2026 · his own Wikipedia page and Dungeons and Dragons stat block",
       "img": "",
-      "amedia": null,
+      "amedia": {
+       "kind": "yt",
+       "id": "wHdVnikj39U",
+       "start": 0,
+       "video": true
+      },
       "note": [
-       "They deliberately \"retire\" character designs on a rotation, creating scarcity and a resale market where discontinued pieces sell for huge sums",
-       "Their Amuseables line broke the assumption that a plush toy has to be an animal, turning coffee cups, toast, and avocados into collectible lifestyle objects",
-       "Their pop-ups include a Fish & Chips counter in Selfridges in London"
+       "The original video was filmed by Ballard resident Kiana Hall, who spotted him on an evening walk in July 2026",
+       "He's since been named Washingtonian of the Day by the state governor, been put forward for a Seattle city proclamation, and been featured by the Mariners at their games",
+       "Wildlife officials have asked people not to approach him. People are approaching him anyway."
       ],
-      "source": "TIME 100 Most Influential Companies 2026; Inside Retail, October 2025; ITV News, October 2026",
+      "source": "Smithsonian Magazine, July 2026; KOMO News, July 2026",
       "stat": "",
       "statLabel": ""
      }
@@ -2890,46 +2890,6 @@ const SEASONS = [
     "color": "#a855f7",
     "questions": [
      {
-      "q": "An urban legend circulating at Mormon universities describes a sexual loophole around the prohibition on premarital sex. It involves a couple staying completely still while a friend shakes the bed.\n\nWhat is this allegedly called?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Soaking",
-      "sub": "A rumoured practice at Brigham Young University · went viral on TikTok · nobody has ever proved it happens",
-      "img": "",
-      "amedia": null,
-      "note": [
-       "Whether soaking is real is genuinely debated. Most former BYU students deny it, and a few claim to know someone who's done it",
-       "The friend shaking the bed is called a jump-humper",
-       "The logic: movement constitutes the sin, so outsourcing the movement to a third party creates a theological loophole"
-      ],
-      "source": "Know Your Meme; MEL Magazine, 2017; Rolling Stone, 2022",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "In 1990, a US survey counted about 8,000 followers of one alternative religion. By 2008, it was over 340,000.\n\nWhich religion?",
-      "media": null,
-      "options": [
-       "Scientology",
-       "Rastafari",
-       "Wicca",
-       "Hare Krishna"
-      ],
-      "correct": 2,
-      "answer": "Wicca",
-      "sub": "American Religious Identification Survey, 1990 and 2008 · a roughly 40-fold jump",
-      "img": "",
-      "amedia": null,
-      "note": [
-       "Some later estimates put US Wiccans and Pagans at over a million",
-       "The explosion is driven by young people leaving organized religion, a rise in nature-based spirituality, and digital communities making niche beliefs easily accessible"
-      ],
-      "source": "Trinity College ARIS Survey, 1990 and 2008; Quartzy, 2018",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
       "q": "The Hebrew Bible, the New Testament and the Quran are full of it. 40 days in the desert. 40 years of wandering. 40 days and nights of rain.\n\nAccording to many biblical scholars, what did the number 40 actually mean?",
       "media": null,
       "options": [
@@ -2949,6 +2909,28 @@ const SEASONS = [
        "The specificity generations of readers took literally may never have been intended to be specific at all"
       ],
       "source": "Jewish Encyclopedia; Oxford Bible Commentary",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "The Star of David is one of the most recognizable symbols in the world.\n\nWhen was it first chosen for a Jewish national flag?",
+      "media": null,
+      "options": [
+       "In the time of King David, around 1000 BCE",
+       "During the construction of Solomon's Temple, around 950 BCE",
+       "When the Maccabees retook Jerusalem, around 164 BCE",
+       "At the First Zionist Congress in 1897"
+      ],
+      "correct": 3,
+      "answer": "At the First Zionist Congress in 1897",
+      "sub": "Chosen for the Zionist flag in Basel · Prague's Jewish community had used it as an official emblem centuries earlier",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "It was a generic ancient geometric motif used across cultures as a decorative and magical symbol",
+       "The flag everyone associates with thousands of years of Jewish history dates from 1897"
+      ],
+      "source": "Britannica; First Zionist Congress records",
       "stat": "",
       "statLabel": ""
      },
@@ -2976,24 +2958,42 @@ const SEASONS = [
       "statLabel": ""
      },
      {
-      "q": "The Star of David is one of the most recognizable symbols in the world.\n\nWhen was it first chosen for a Jewish national flag?",
+      "q": "In 1990, a US survey counted about 8,000 followers of one alternative religion. By 2008, it was over 340,000.\n\nWhich religion?",
       "media": null,
       "options": [
-       "In the time of King David, around 1000 BCE",
-       "During the construction of Solomon's Temple, around 950 BCE",
-       "When the Maccabees retook Jerusalem, around 164 BCE",
-       "At the First Zionist Congress in 1897"
+       "Scientology",
+       "Rastafari",
+       "Wicca",
+       "Hare Krishna"
       ],
-      "correct": 3,
-      "answer": "At the First Zionist Congress in 1897",
-      "sub": "Chosen for the Zionist flag in Basel · Prague's Jewish community had used it as an official emblem centuries earlier",
+      "correct": 2,
+      "answer": "Wicca",
+      "sub": "American Religious Identification Survey, 1990 and 2008 · a roughly 40-fold jump",
       "img": "",
       "amedia": null,
       "note": [
-       "It was a generic ancient geometric motif used across cultures as a decorative and magical symbol",
-       "The flag everyone associates with thousands of years of Jewish history dates from 1897"
+       "Some later estimates put US Wiccans and Pagans at over a million",
+       "The explosion is driven by young people leaving organized religion, a rise in nature-based spirituality, and digital communities making niche beliefs easily accessible"
       ],
-      "source": "Britannica; First Zionist Congress records",
+      "source": "Trinity College ARIS Survey, 1990 and 2008; Quartzy, 2018",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "An urban legend circulating at Mormon universities describes a sexual loophole around the prohibition on premarital sex. It involves a couple staying completely still while a friend shakes the bed.\n\nWhat is this allegedly called?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Soaking",
+      "sub": "A rumoured practice at Brigham Young University · went viral on TikTok · nobody has ever proved it happens",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "Whether soaking is real is genuinely debated. Most former BYU students deny it, and a few claim to know someone who's done it",
+       "The friend shaking the bed is called a jump-humper",
+       "The logic: movement constitutes the sin, so outsourcing the movement to a third party creates a theological loophole"
+      ],
+      "source": "Know Your Meme; MEL Magazine, 2017; Rolling Stone, 2022",
       "stat": "",
       "statLabel": ""
      }
@@ -3001,7 +3001,7 @@ const SEASONS = [
    },
    {
     "id": "s3-elections",
-    "name": "ELECTIONS",
+    "name": "ISRAELI ELECTIONS",
     "subname": "Stuff you should know before the October 2026 election",
     "format": "Five questions about how elections actually work in Israel.",
     "bonus": false,
@@ -3026,47 +3026,40 @@ const SEASONS = [
       "statLabel": ""
      },
      {
-      "q": "Israel's system for handing out leftover votes is named after two politicians from opposing parties who teamed up in 1973.\n\nWhat's it called?",
+      "q": "Israelis don't tick a box on election day. They pick a paper slip from a tray and seal it in an envelope.\n\nWhat's printed in big type on each slip to tell the parties apart?",
       "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "The Bader-Ofer method",
-      "sub": "Named after MKs Yohanan Bader (Gahal) and Avraham Ofer (Alignment) · the maths is identical to the D'Hondt method",
+      "options": [
+       "The party leader's photo",
+       "A party colour",
+       "One to four Hebrew letters",
+       "A list number"
+      ],
+      "correct": 2,
+      "answer": "One to four Hebrew letters",
+      "sub": "Likud has used the same three since 1973: מחל, which spells the Hebrew word for \"forgive\"",
       "img": "",
       "amedia": null,
       "note": [
-       "Because Israel uses pure proportional representation, seats are handed out by share of the national vote, but party totals rarely divide evenly, leaving leftover votes that didn't quite add up to a full seat on their own",
-       "To avoid wasting those leftovers, allied parties sign agreements before the election to pool their remaining unallocated votes together, giving them a better shot at claiming an extra seat",
-       "The math favors larger parties and blocs. The small parties fought it through an 18-hour Knesset debate and lost, 75 to 20"
+       "Put two slips in the envelope, even two for the same party, and your vote doesn't count"
       ],
-      "source": "Israel Democracy Institute; Wikipedia; Times of Israel",
+      "source": "Central Elections Committee; Times of Israel; Ynet",
       "stat": "",
       "statLabel": ""
      },
      {
-      "q": "In April 2024, this former Knesset member, cosmetics mogul, and 1983 Eurovision hopeful released a defiant pop-protest song aimed at Iran.\n\nWho is she?",
-      "media": {
-       "kind": "yt",
-       "id": "XV7ow8VUSxU",
-       "start": 0,
-       "video": false
-      },
+      "q": "In more than 75 years of Israeli elections, how many times has a single party won an outright majority of 61 seats in the Knesset?",
+      "media": null,
       "options": [],
       "correct": -1,
-      "answer": "Pnina Rosenblum",
-      "sub": "Model, businesswoman, and Likud MK from 2005 to 2006 · released \"Iran Don't Shoot\" in April 2024 amid Iranian missile strikes",
+      "answer": "Zero. It has never happened.",
+      "sub": "Every Israeli government in history has been a coalition · the closest any party came was Alignment in 1969 with 56 seats",
       "img": "",
-      "amedia": {
-       "kind": "yt",
-       "id": "XV7ow8VUSxU",
-       "start": 0,
-       "video": true
-      },
+      "amedia": null,
       "note": [
-       "In 1983 she tried to become Israel's Eurovision entry. She came last in the national selection, but the song became a local hit anyway",
-       "She ran her own party list in 1999, years before she eventually served in the Knesset for Likud"
+       "The system was arguably designed this way: proportional representation with a low threshold almost guarantees fragmentation",
+       "Even Alignment's record 56 seats came from a merged list of Labor and Mapam, so the record holder was itself a team-up"
       ],
-      "source": "Wikipedia; Israel Hayom, April 2024; original YouTube upload",
+      "source": "Knesset official records; Israel Democracy Institute",
       "stat": "",
       "statLabel": ""
      },
@@ -3094,19 +3087,20 @@ const SEASONS = [
       "statLabel": ""
      },
      {
-      "q": "In more than 75 years of Israeli elections, how many times has a single party won an outright majority of 61 seats in the Knesset?",
+      "q": "Israel's system for handing out leftover votes is named after two politicians from opposing parties who teamed up in 1973.\n\nWhat's it called?",
       "media": null,
       "options": [],
       "correct": -1,
-      "answer": "Zero. It has never happened.",
-      "sub": "Every Israeli government in history has been a coalition · the closest any party came was Alignment in 1969 with 56 seats",
+      "answer": "The Bader-Ofer method",
+      "sub": "Named after MKs Yohanan Bader (Gahal) and Avraham Ofer (Alignment) · the maths is identical to the D'Hondt method",
       "img": "",
       "amedia": null,
       "note": [
-       "The system was arguably designed this way: proportional representation with a low threshold almost guarantees fragmentation",
-       "Even Alignment's record 56 seats came from a merged list of Labor and Mapam, so the record holder was itself a team-up"
+       "Because Israel uses pure proportional representation, seats are handed out by share of the national vote, but party totals rarely divide evenly, leaving leftover votes that didn't quite add up to a full seat on their own",
+       "To avoid wasting those leftovers, allied parties sign agreements before the election to pool their remaining unallocated votes together, giving them a better shot at claiming an extra seat",
+       "The math favors larger parties and blocs. The small parties fought it through an 18-hour Knesset debate and lost, 75 to 20"
       ],
-      "source": "Knesset official records; Israel Democracy Institute",
+      "source": "Israel Democracy Institute; Wikipedia; Times of Israel",
       "stat": "",
       "statLabel": ""
      }
@@ -3121,12 +3115,31 @@ const SEASONS = [
     "color": "#ec4899",
     "questions": [
      {
+      "q": "Heinrich Schliemann excavated the ruins of ancient Troy in the late 19th century.\n\nIn what modern-day country are those ruins actually located?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Turkey (Türkiye)",
+      "sub": "The ruins of Troy are at Hisarlik in northwestern Turkey · UNESCO World Heritage Site since 1998",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "Heinrich Schliemann dug there on and off between 1870 and 1890, and his giant trench destroyed much of what he was looking for",
+       "The gold he found was too old to be Priam's treasure, and most of it ended up in Moscow, where it remains",
+       "Nine distinct layers of city have been found at Hisarlik, each built on top of the last",
+       "Troy VI or VII, dating to around 1200 BCE, is the most likely candidate for the city of the Trojan War"
+      ],
+      "source": "UNESCO World Heritage Centre; Britannica; Heinrich Schliemann excavation records",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
       "q": "Lupita Nyong'o's casting as Helen of Troy in The Odyssey sparked a culture war, with large parts of the internet insisting Helen had to be white.\n\nAccording to the actual myth, how was Helen born?",
       "media": null,
       "options": [],
       "correct": -1,
       "answer": "She hatched from an egg",
-      "sub": "Zeus took the form of a swan to seduce Leda, and Helen hatched from an egg · Lupita's response: \"This is a mythological story\"",
+      "sub": "Zeus took the form of a swan to seduce Leda, and Helen hatched from an egg · anything with the swan counts too · Lupita's response: \"This is a mythological story\"",
       "img": "assets/leda-and-swan-a.jpg",
       "amedia": null,
       "note": [
@@ -3134,25 +3147,6 @@ const SEASONS = [
        "Nolan praised her, saying \"the strength and the poise\" were so important to the character of Helen"
       ],
       "source": "Theoi Greek Mythology; Apollodorus, Library 3.10.7",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "Most people picture ancient Greece as marble columns and togas. The Odyssey is actually set in a completely different era.\n\nWhat age?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "The Bronze Age",
-      "sub": "Late Bronze Age, around 1200 BCE · the Mycenaean civilization that produced Odysseus collapsed shortly after the events of the poem",
-      "img": "",
-      "amedia": null,
-      "note": [
-       "The Bronze Age collapse is one of history's great unsolved mysteries",
-       "Within a few decades of the Trojan War's supposed date, almost every major palace civilization in the eastern Mediterranean had been destroyed",
-       "The Mycenaeans and the Hittites were gone, and nobody knows exactly why",
-       "The world Odysseus came home to was already ending"
-      ],
-      "source": "Encyclopaedia Britannica; The Oxford Classical Dictionary",
       "stat": "",
       "statLabel": ""
      },
@@ -3168,10 +3162,29 @@ const SEASONS = [
       "note": [
        "Homer never described what the Sirens looked like",
        "The bird version comes from Greek art, where Sirens show up as winged women on vases and grave monuments, possibly as guides for the dead",
-       "The fish tail arrived in medieval European illustration and stuck",
-       "The bones are Homer's. The tail is medieval."
+       "The fish tail took over later, in medieval European art, and stuck",
+       "The bones are Homer's. The tail came later."
       ],
       "source": "Homer, Odyssey Book 12; British Museum collection notes",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Most people picture ancient Greece as marble columns and togas. The Odyssey is actually set in a completely different era.\n\nWhat age?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "The Bronze Age",
+      "sub": "Late Bronze Age, around 1200 BCE · Mycenaean counts too · the civilization that produced Odysseus collapsed shortly after the events of the poem",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "The Bronze Age collapse is one of history's great unsolved mysteries",
+       "Within a few decades of the Trojan War's supposed date, almost every major palace civilization in the eastern Mediterranean had been destroyed",
+       "The Mycenaeans and the Hittites were gone, and nobody knows exactly why",
+       "The world Odysseus came home to was already ending"
+      ],
+      "source": "Encyclopaedia Britannica; The Oxford Classical Dictionary",
       "stat": "",
       "statLabel": ""
      },
@@ -3189,25 +3202,6 @@ const SEASONS = [
        "Nolan blended Roman epic tradition into the mix to flesh out the Trojan War prologue and bring in characters like Sinon, who is not mentioned anywhere in Homer's Odyssey or Iliad"
       ],
       "source": "Britannica; JustWatch",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "Heinrich Schliemann excavated the ruins of ancient Troy in the late 19th century.\n\nIn what modern-day country are those ruins actually located?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Turkey (Türkiye)",
-      "sub": "The ruins of Troy are at Hisarlik in northwestern Turkey · UNESCO World Heritage Site since 1998",
-      "img": "",
-      "amedia": null,
-      "note": [
-       "Heinrich Schliemann dug there on and off between 1870 and 1890, and his giant trench destroyed much of what he was looking for",
-       "The gold he found was too old to be Priam's treasure, and most of it ended up in Moscow, where it remains",
-       "Nine distinct layers of city have been found at Hisarlik, each built on top of the last",
-       "Troy VI or VII, dating to around 1200 BCE, is the most likely candidate for the city of the Trojan War"
-      ],
-      "source": "UNESCO World Heritage Centre; Britannica; Heinrich Schliemann excavation records",
       "stat": "",
       "statLabel": ""
      }
