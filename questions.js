@@ -629,8 +629,104 @@ const SEASONS = [
     "color": "#ff3d8b"
    },
    {
-    "id": "s1-histsci",
-    "name": "HISTORY & SCIENCE",
+    "id": "s1-history",
+    "name": "HISTORY",
+    "subname": "",
+    "format": "",
+    "bonus": false,
+    "questions": [
+     {
+      "q": "Nintendo was founded in 1889.\n\nWhat did it originally make?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Playing cards",
+      "sub": "Handmade hanafuda cards, in Kyoto",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "It didn't start making toys until the 1960s"
+      ],
+      "source": "Nintendo; Wikipedia",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Which came first: the lighter or the match you strike?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "The lighter",
+      "sub": "Döbereiner's lamp, 1823. John Walker's friction match came in 1826.",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Woolly mammoths were still alive when one of these was built.\n\nWhich one?",
+      "media": null,
+      "options": [
+       "The Colosseum",
+       "The Parthenon",
+       "The Great Pyramid of Giza",
+       "Petra"
+      ],
+      "correct": 2,
+      "answer": "The Great Pyramid of Giza",
+      "sub": "The last herd lived on Wrangel Island, in the Arctic, until about 4,000 years ago",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "Humans didn't reach the island until about 400 years after the last mammoth died"
+      ],
+      "source": "National Geographic; Gizmodo",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "The world's first vending machine was built nearly 2,000 years ago.\n\nWhat did it sell?",
+      "media": null,
+      "options": [
+       "Wine",
+       "Holy water",
+       "Olive oil",
+       "Incense"
+      ],
+      "correct": 1,
+      "answer": "Holy water",
+      "sub": "Built by Hero of Alexandria in the 1st century, for an Egyptian temple",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "You dropped in a coin, it tipped a lever that opened a valve, and the water stopped when the coin slid off"
+      ],
+      "source": "Mental Floss; 99% Invisible",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Where did history's first gender reassignment surgery take place?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Germany (Berlin)",
+      "sub": "Dora Richter, at Magnus Hirschfeld's Institute for Sexual Science in Berlin, in 1931",
+      "img": "",
+      "amedia": null,
+      "note": [],
+      "source": "",
+      "stat": "",
+      "statLabel": ""
+     }
+    ],
+    "color": "#ff3d8b"
+   },
+   {
+    "id": "s1-science",
+    "name": "SCIENCE",
     "subname": "",
     "format": "",
     "bonus": false,
@@ -664,26 +760,28 @@ const SEASONS = [
       "statLabel": ""
      },
      {
+      "q": "On which planet is a day longer than a year?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Venus",
+      "sub": "It also spins backwards, so the Sun rises in the west",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "One spin takes 243 Earth days. One trip round the Sun takes 225."
+      ],
+      "source": "NASA",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
       "q": "What is the nearest star to Earth, apart from the Sun?",
       "media": null,
       "options": [],
       "correct": -1,
       "answer": "Proxima Centauri",
       "sub": "Also called Alpha Centauri C, about 4.24 light years away",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
-     },
-     {
-      "q": "Which came first: the lighter or the match you strike?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "The lighter",
-      "sub": "Döbereiner's lamp, 1823. John Walker's friction match came in 1826.",
       "img": "",
       "amedia": null,
       "note": [],
@@ -704,23 +802,9 @@ const SEASONS = [
       "source": "",
       "stat": "",
       "statLabel": ""
-     },
-     {
-      "q": "Where did history's first gender reassignment surgery take place?",
-      "media": null,
-      "options": [],
-      "correct": -1,
-      "answer": "Germany (Berlin)",
-      "sub": "Dora Richter, at Magnus Hirschfeld's Institute for Sexual Science in Berlin, in 1931",
-      "img": "",
-      "amedia": null,
-      "note": [],
-      "source": "",
-      "stat": "",
-      "statLabel": ""
      }
     ],
-    "color": "#ff3d8b"
+    "color": "#3dd6ff"
    },
    {
     "id": "s1-geography",
