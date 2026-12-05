@@ -139,8 +139,8 @@ const SEASONS = [
    },
    {
     "id": "s1-warmup",
-    "name": "WARM UP",
-    "subname": "Name the babies",
+    "name": "BABIES",
+    "subname": "Name the baby animal",
     "format": "Name the baby.",
     "bonus": false,
     "color": "#ff6eb4",
