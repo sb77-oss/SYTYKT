@@ -200,6 +200,27 @@ const SEASONS = [
       "source": "",
       "stat": "",
       "statLabel": ""
+     },
+     {
+      "q": "Along with the platypus, echidnas are the only mammals that lay eggs.\n\nWhat's a baby echidna called?",
+      "media": null,
+      "options": [
+       "Hatchling",
+       "Joey",
+       "Puggle",
+       "Kit"
+      ],
+      "correct": 2,
+      "answer": "Puggle",
+      "sub": "It shares the name with the beagle-pug cross dog",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "The egg hatches after about 10 days, in a pouch the mother only grows while she's raising a baby"
+      ],
+      "source": "San Diego Zoo; Popular Science; Taronga Zoo",
+      "stat": "",
+      "statLabel": ""
      }
     ]
    },
@@ -569,6 +590,38 @@ const SEASONS = [
       "amedia": null,
       "note": [],
       "source": "",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Ed Sheeran wrote one of his biggest hits at a songwriting camp with Rihanna in mind, then kept it for himself.\n\nWhich song?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Shape of You",
+      "sub": "He never sent it to her because the lyrics mention Van Morrison",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "It was first started for Little Mix"
+      ],
+      "source": "BBC Radio 1; NME; The Fader",
+      "stat": "",
+      "statLabel": ""
+     },
+     {
+      "q": "Lil Nas X bought the beat for Old Town Road online for $30.\n\nThe banjo loop in it comes from which industrial rock band?",
+      "media": null,
+      "options": [],
+      "correct": -1,
+      "answer": "Nine Inch Nails",
+      "sub": "Trent Reznor got a writing credit, and his first number one",
+      "img": "",
+      "amedia": null,
+      "note": [
+       "The Dutch producer, YoungKio, found the track through YouTube's suggested videos and had never heard of the band"
+      ],
+      "source": "Wikipedia; Rolling Stone; Stereogum",
       "stat": "",
       "statLabel": ""
      }
